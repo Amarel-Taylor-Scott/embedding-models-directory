@@ -1,8 +1,8 @@
-"""Embedding Models Directory — curated registry.
+"""Embedding Models Directory: curated registry.
 
-A catalog of text embedding models — both hosted API models and open-weight
-models you can self-host — used for semantic search, RAG, clustering, and
-classification. Entries are public models catalogued with links — no weights or
+A catalog of text embedding models: both hosted API models and open-weight
+models you can self-host: used for semantic search, RAG, clustering, and
+classification. Entries are public models catalogued with links: no weights or
 third-party code are vendored here.
 
 Each entry records: model name, provider/org, category (API vs open), embedding
@@ -10,7 +10,7 @@ dimensions, max input tokens (context), whether weights are open, license, a
 short note, and links. Dimensions for models that support Matryoshka/variable
 output are given at their default/native size. Curation is best-effort and
 community-correctable via PRs; specs reflect public documentation at time of
-writing — verify against the provider before relying on exact numbers.
+writing: verify against the provider before relying on exact numbers.
 """
 
 from __future__ import annotations
@@ -54,7 +54,7 @@ class EmbeddingModel:
 
 
 # ---------------------------------------------------------------------------
-# Registry — curated, public embedding models (links only; no weights vendored).
+# Registry: curated, public embedding models (links only; no weights vendored).
 # ---------------------------------------------------------------------------
 MODELS: list[EmbeddingModel] = [
     # --- Hosted API (proprietary) ---

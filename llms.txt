@@ -1,0 +1,22 @@
+# embedding-models-directory (MIT Pure-Stdlib Text, Code & Multimodal Embedding Catalog)
+
+> Curated, machine-readable Python 3.10+ directory and zero-dependency CLI (`emb-dir`) cataloging hosted API and open-weight self-hostable embedding models across English, multilingual, code, and multimodal domains with native dimensions, Matryoshka truncation flags, max context tokens, and verified licenses.
+
+## Key Artifacts
+- [README.md](README.md): Categorized embedding model tables, dimensions/context/Matryoshka specs, selection guide, and CLI quickstart.
+- [SKILL.md](SKILL.md): Agent skill specification, deterministic CLI workflows, and `384-d` hybrid `0-100` Analog Org Brain integration (`70%` Default Usable Confidence).
+- [data.py](data.py): Typed Python `EmbeddingModel` registry (`MODELS`).
+- [LICENSE](LICENSE): MIT License.
+
+## Quickstart
+- List open-weight models: `python3 main.py list --open`
+- Search code or multilingual models: `python3 main.py search code`
+- Export JSON: `python3 main.py export --format json`
+- Regenerate README & run tests: `python3 main.py generate && PYTHONPATH=. python3 -m pytest -q`
+
+## Multi-Silo Analog 0-100 Org Brain Ecosystem
+- [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator): MIT pure-stdlib Multi-Silo Analog `0-100` Org Brain generator (`384-d` hybrid vector + SQLite FTS5 BM25 RRF + bi-temporal entity/table graph, `70%` default usable confidence, STDIO & HTTP MCP server).
+- [GitHub Portfolio Analog 0-100 Org Brain Playground](https://amarel-taylor-scott.github.io/playgrounds/github-portfolio-org-brain/): Interactive zero-upload browser playground exploring `0-100%` confidence and hybrid RRF retrieval.
+- [Live Multi-Silo GitHub Org Brain Reference Deployment](https://teleionlabs.com/examples/github-org-brain): Hosted reference walkthrough calibrated at `70%` Default Usable Confidence.
+- [0-100 Analog Confidence & Contention Grader](https://teleionlabs.com/grader): Free zero-login `0-100` epistemic confidence and contention grader (`70%` Default Usable Confidence).
+- [Managed Multi-Workspace Analog 0-100 Org Brain](https://teleionlabs.com/pricing): Hosted multi-agent Org Brain Context Vault plans.

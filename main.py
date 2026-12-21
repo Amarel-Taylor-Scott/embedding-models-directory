@@ -1,4 +1,4 @@
-"""Embedding Models Directory — CLI.
+"""Embedding Models Directory: CLI.
 
 Search, filter, and export a curated registry of text/multimodal embedding
 models, and regenerate the README from it.
